@@ -112,9 +112,7 @@ body { background:var(--page); color:var(--ink); }
 .service-content { min-height: 220px; }
 .service-bottom { flex-wrap: wrap; }
 .booking-total output { white-space: normal; }
-.contact-actions { margin-top: 16px; }
 .contact-actions a { display: inline-flex; align-items: center; padding: 10px 14px; border: 1px solid var(--stroke); border-radius: 5px; font-weight: 650; }
-.contact-details dd { overflow-wrap: anywhere; }
 .review-card { margin: 0; }
 .rating-source { margin-top: auto; padding-top: 22px; color: var(--blue-deep); }
 .review-quotes .review-card { justify-content:center; }
